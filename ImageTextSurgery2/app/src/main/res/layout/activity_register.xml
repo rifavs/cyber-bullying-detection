@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/cyber_b"
+
+    tools:context=".RegisterActivity">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="30dp"
+                android:text="REGISTER"
+                android:textColor="#0C1B71"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+
+            <ImageButton
+                android:id="@+id/imageButton"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                tools:srcCompat="@tools:sample/avatars" />
+
+            <EditText
+                    android:id="@+id/edtxtfname"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:hint="Enter First Name"
+                    android:inputType="textPersonName" />
+
+
+            <EditText
+                android:id="@+id/edtxtLname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:hint="Enter Last Name"
+                android:layout_gravity="center"
+                android:inputType="textPersonName" />
+
+            <EditText
+                android:id="@+id/edtxtPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:maxLength="10"
+                android:hint="Enter phone No"
+                android:layout_gravity="center"
+                android:inputType="phone" />
+
+            <EditText
+                android:id="@+id/edtxtPlace"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:layout_gravity="center"
+                android:hint="Enter your place"
+                android:inputType="textPersonName" />
+            <EditText
+                android:id="@+id/edtxtage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:maxLength="2"
+                android:layout_gravity="center"
+                android:hint="Enter your Age"
+                android:inputType="number" />
+
+            <EditText
+                android:id="@+id/edtxtemnum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:layout_gravity="center"
+                android:maxLength="10"
+                android:hint="Enter your Emergency Number"
+                android:inputType="number" />
+
+            <EditText
+                android:id="@+id/edtxtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:layout_gravity="center"
+                android:hint="Enter your Email"
+                android:inputType="textEmailAddress" />
+
+
+
+            <EditText
+                android:id="@+id/edtxtusname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:hint="Enter your Username"
+                android:inputType="textPersonName"
+                />
+
+            <EditText
+                android:id="@+id/edtxtPass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:hint="Enter your Password"
+                android:inputType="textPassword" />
+
+            <EditText
+                android:id="@+id/cpassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_marginTop="30dp"
+                android:hint="Confirm your Password"
+                android:inputType="textPassword" />
+
+
+            <Button
+                android:id="@+id/btnReg"
+                android:layout_width="wrap_content"
+                android:gravity="center"
+                android:layout_height="wrap_content"
+                android:text="REGISTER" />
+
+            <Button
+                android:id="@+id/button3"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:text="RESET" />
+
+
+
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

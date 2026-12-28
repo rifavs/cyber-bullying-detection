@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.imagetextsurgery">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/cyber_c"
+        android:label="CyberAid"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@drawable/cyber_c"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ImageTextSurgery"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".change_password"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".Mycomments"
+            android:exported="false" />
+        <activity
+            android:name=".User_view_all_post"
+            android:exported="false" />
+        <activity
+            android:name=".Audio_upload"
+            android:exported="false" />
+        <activity android:name=".Comment" />
+        <activity android:name=".ChatHere" />
+        <activity android:name=".Viewprofile" />
+        <activity android:name=".OthersPost" />
+        <activity android:name=".MyPosts" />
+        <activity android:name=".UserAddImages" />
+        <activity android:name=".ViewMyFriends" />
+        <activity android:name=".ViewFriendRequestsMe" />
+        <activity android:name=".ViewCommentss" />
+        <activity android:name=".SendFriendRequest" />
+        <activity android:name=".ViewFriendRequest" />
+        <activity android:name=".Search_User" />
+        <activity android:name=".Sendcomplaints" />
+        <activity android:name=".Userhome" />
+        <activity android:name=".IpSetting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".Login" />
+        <activity android:name=".MainActivity" />
+    </application>
+
+</manifest>

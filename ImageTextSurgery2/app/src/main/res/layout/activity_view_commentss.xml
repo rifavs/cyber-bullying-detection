@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="@drawable/cyber_b"
+    tools:context=".ViewCommentss">
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:text="COMMENT ON POST" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/ic_launcher_background" />
+
+
+<!--    <EditText-->
+<!--        android:id="@+id/educomment"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:ems="10"-->
+<!--        android:layout_marginTop="30dp"-->
+<!--        android:hint="Enter Your Comment"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:inputType="textPersonName"/>-->
+<!--    <Button-->
+<!--        android:id="@+id/btncomment"-->
+<!--        android:layout_marginTop="30dp"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="COMMENT" />-->
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:background="#fff"
+        android:layout_height="match_parent" />
+
+
+
+</LinearLayout>

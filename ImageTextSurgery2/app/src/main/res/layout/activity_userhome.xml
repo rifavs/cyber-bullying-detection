@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/cyber_b"
+    tools:context=".Userhome">
+
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+
+        android:text="SEND FRIEND REQUEST"
+        app:backgroundTint="#0C1B71" />
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="VIEW DETAILS"
+        app:backgroundTint="#0C1B71" />
+<!--    <Button-->
+<!--        android:id="@+id/btn3"-->
+<!--        android:layout_width="200dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="30dp"-->
+<!--        app:backgroundTint="#0C1B71"-->
+<!--        android:text="Upload Audio" />-->
+    <Button
+        android:id="@+id/btn4"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="MY FRIENDS"
+        app:backgroundTint="#0C1B71" />
+
+    <Button
+        android:id="@+id/btn5"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="ADD IMAGE"
+        app:backgroundTint="#0C1B71" />
+
+    <Button
+        android:id="@+id/btn6"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="MY Profile"
+        app:backgroundTint="#0C1B71" />
+    <Button
+        android:id="@+id/btncomp"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="MY Complaints"
+        app:backgroundTint="#0C1B71" />
+
+    <Button
+        android:id="@+id/btn7"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Logout"
+        app:backgroundTint="#0C1B71" />
+
+</LinearLayout>
